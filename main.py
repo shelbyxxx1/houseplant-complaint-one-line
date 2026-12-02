@@ -1,7 +1,10 @@
+"""Write one line of 1–140 UTF-8 characters and at most 20 words to /output/entry.txt, using MAKEFUN_OUTPUT_DIR when set."""
+
 from os import getenv
 from pathlib import Path
 
 
+# This is the entry text verbatim.
 ENTRY_TEXT = "Seven days without water. I've made arrangements with the humidifier. We're happy now. Don't come back."
 
 
